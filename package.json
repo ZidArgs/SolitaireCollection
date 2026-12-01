@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Collection of solitaire games for the web and mobile",
   "author": "Denis Weiß (ZidArgs)",
-  "license": "MIT",
+  "license": "GPL-3.0",
   "homepage": "https://github.com/ZidArgs/SolitaireCollection",
   "repository": {
     "type": "git",
