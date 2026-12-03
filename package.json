@@ -16,7 +16,7 @@
   "dependencies": {
     "@emcjs/core": "https://github.com/ZidArgs/emcJS-Core.git/#1.6.1",
     "@emcjs/logic": "https://github.com/ZidArgs/emcJS-Logic.git/#0.3.0",
-    "@emcjs/fe": "https://github.com/ZidArgs/emcJS-FE.git/#0.3.1",
+    "@emcjs/fe": "https://github.com/ZidArgs/emcJS-FE.git/#0.3.3",
     "jswebservice": "https://github.com/ZidArgs/JSWebservice.git/#3.2.5"
   },
   "devDependencies": {
@@ -25,7 +25,7 @@
     "@babel/plugin-syntax-import-assertions": "^7.27.1",
     "@babel/plugin-syntax-top-level-await": "^7.14.5",
     "@stylistic/eslint-plugin": "^5.3.1",
-    "@zidargs/buildtools": "https://github.com/ZidArgs/BuildTools.git/#1.2.1",
+    "@zidargs/buildtools": "https://github.com/ZidArgs/BuildTools.git/#1.2.2",
     "eslint": "^9.35.0",
     "gulp": "^4.0.2",
     "gulp-autoprefixer": "^7.0.1",
