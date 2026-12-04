@@ -1,5 +1,5 @@
-import ObservableIDBProxyStorage from "@emcjs/core/data/storage/observable/ObservableIDBProxyStorage.js";
+import BufferedIDBProxyStorage from "@emcjs/fe/data/storage/buffered/BufferedIDBProxyStorage.js";
 
-const GameStateStorage = await ObservableIDBProxyStorage.create("games");
+const GameStateStorage = await BufferedIDBProxyStorage.create("games");
 
 export default GameStateStorage;
